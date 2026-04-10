@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "acf/hero",
+	"title": "Hero",
+	"description": "Full-width hero section with headline, subtext, and a CTA.",
+	"category": "mbj-blocks",
+	"icon": "cover-image",
+	"keywords": ["hero", "banner", "header"],
+	"acf": {
+		"mode": "preview",
+		"renderTemplate": "render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false,
+		"jsx": false,
+		"color": { "background": false, "text": false, "link": false },
+		"spacing": { "margin": false, "padding": false },
+		"typography": { "fontSize": false }
+	},
+	"style": "file:./style.css",
+	"script": "file:./script.js",
+	"editorScript": false,
+	"editorStyle": false
+}

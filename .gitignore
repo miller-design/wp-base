@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Node (if a build step is added later)
+node_modules/
+
+# PHP / Composer
+vendor/
+composer.lock
+
+# Build artefacts (if added later)
+dist/
+*.min.css
+*.min.js
